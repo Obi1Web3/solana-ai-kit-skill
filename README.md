@@ -19,7 +19,11 @@ obiwan@obi1web3:~/solana-ai-kit-skill$ ./run.sh
 
 ## What this project does
 
-A short description of the repository goes here.
+<div align="center">
+
+[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=obi1web3&repo=solana-ai-kit-skill&theme=chartreuse-dark&hide_border=true)](https://github.com/obi1web3/solana-ai-kit-skill)
+
+</div>
 
 ## Installation
 

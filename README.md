@@ -1,11 +1,13 @@
 <div align="center">
-  
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=700&color=39FF14&center=true&vCenter=true&width=700&lines=root%40obi1web3%3A~%24+cd+solana-ai-kit-skill;Loading+AI+agent+skills;Compiling+Solana+workflows;Ready+to+ship." alt="Solana AI Kit Skill" />
+
+[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=obi1web3&repo=solana-ai-kit-skill&theme=chartreuse-dark&hide_border=true)](https://github.com/obi1web3/solana-ai-kit-skill)
 
 </div>
 
 ```console
-obiwan@obi1web3:~$ git clone git clone https://github.com/obi1web3/solana-ai-kit-skill.git
+obiwan@obi1web3:~$ git clone [https://github.com/obi1web3/solana-ai-kit-skill.git](https://github.com/obi1web3/solana-ai-kit-skill.git)
 Cloning into 'solana-ai-kit-skill'...
 remote: Enumerating objects: done.
 Receiving objects: 100% (128/128), done.
@@ -17,13 +19,21 @@ obiwan@obi1web3:~/solana-ai-kit-skill$ ./run.sh
 [ OK ] Awaiting input
 ```
 
-## What this project does
+## Overview
 
-<div align="center">
+Describe what the project does and why it exists.
 
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=obi1web3&repo=solana-ai-kit-skill&theme=chartreuse-dark&hide_border=true)](https://github.com/obi1web3/solana-ai-kit-skill)
+## Installation
 
-</div>
+Step-by-step setup instructions.
+
+## Usage
+
+How to run and use the project.
+
+## License
+
+MIT License.
 
 ## Installation
 

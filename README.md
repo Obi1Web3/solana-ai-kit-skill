@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=700&color=39FF14&center=true&vCenter=true&width=700&lines=root%40obi1web3%3A~%24+cd+solana-ai-kit-skill;Loading+AI+agent+skills;Compiling+Solana+workflows;Ready+to+ship." alt="Solana AI Kit Skill" />
+
+</div>
+
 # Solana DeFi & Risk Audit Agent Skill (`solana-defi-ops`)
 
 Built for the **Superteam Earn — Solana AI Kit Skill Bounty** (`https://superteam.fun`).

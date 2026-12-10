@@ -7,7 +7,7 @@
 </div>
 
 ```console
-obiwan@obi1web3:~$ git clone [https://github.com/obi1web3/solana-ai-kit-skill.git](https://github.com/obi1web3/solana-ai-kit-skill.git)
+obiwan@obi1web3:~$ git clone https://github.com/obi1web3/solana-ai-kit-skill.git
 Cloning into 'solana-ai-kit-skill'...
 remote: Enumerating objects: done.
 Receiving objects: 100% (128/128), done.
@@ -18,27 +18,6 @@ obiwan@obi1web3:~/solana-ai-kit-skill$ ./run.sh
 [ OK ] Agent skill loaded
 [ OK ] Awaiting input
 ```
-
-## Overview
-
-Describe what the project does and why it exists.
-
-## Installation
-
-Step-by-step setup instructions.
-
-## Usage
-
-How to run and use the project.
-
-## License
-
-MIT License.
-
-## Installation
-
-Detailed setup instructions go here.
-
 # Solana DeFi & Risk Audit Agent Skill (`solana-defi-ops`)
 
 Built for the **Superteam Earn — Solana AI Kit Skill Bounty** (`https://superteam.fun`).

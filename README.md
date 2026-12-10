@@ -3,6 +3,32 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=700&color=39FF14&center=true&vCenter=true&width=700&lines=root%40obi1web3%3A~%24+cd+solana-ai-kit-skill;Loading+AI+agent+skills;Compiling+Solana+workflows;Ready+to+ship." alt="Solana AI Kit Skill" />
 
 </div>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=700&color=39FF14&center=true&vCenter=true&width=700&lines=root%40obi1web3%3A~%24+cd+solana-ai-kit-skill;Loading+AI+agent+skills;Compiling+Solana+workflows;Ready+to+ship." alt="Solana AI Kit Skill" />
+
+</div>
+
+```console
+obiwan@obi1web3:~$ git clone git clone https://github.com/obi1web3/solana-ai-kit-skill.git
+Cloning into 'solana-ai-kit-skill'...
+remote: Enumerating objects: done.
+Receiving objects: 100% (128/128), done.
+
+obiwan@obi1web3:~$ cd solana-ai-kit-skill
+obiwan@obi1web3:~/solana-ai-kit-skill$ ./run.sh
+[ OK ] Environment ready
+[ OK ] Agent skill loaded
+[ OK ] Awaiting input
+```
+
+## What this project does
+
+A short description of the repository goes here.
+
+## Installation
+
+Detailed setup instructions go here.
 
 # Solana DeFi & Risk Audit Agent Skill (`solana-defi-ops`)
 

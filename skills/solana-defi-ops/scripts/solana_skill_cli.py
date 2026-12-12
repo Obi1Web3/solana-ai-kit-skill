@@ -6,9 +6,9 @@ import sys
 import urllib.request
 import urllib.error
 
-DEFAULT_RPC = "https://solana.com"
-DEVNET_RPC = "https://solana.com"
-JUPITER_QUOTE_API = "https://jup.ag"
+DEFAULT_RPC = "https://solana-rpc.publicnode.com"
+DEVNET_RPC = "https://api.devnet.solana.com"
+JUPITER_QUOTE_API = "https://lite-api.jup.ag/swap/v1"
 
 WELL_KNOWN_MINTS = {
     "SOL": "So11111111111111111111111111111111111111112",
